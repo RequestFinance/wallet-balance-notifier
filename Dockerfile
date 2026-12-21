@@ -1,4 +1,4 @@
-FROM denoland/deno:2.9.8 AS base
+FROM denoland/deno:2.9.9 AS base
 WORKDIR /app
 
 FROM base AS deps
